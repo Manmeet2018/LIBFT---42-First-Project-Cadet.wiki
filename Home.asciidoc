@@ -1,8 +1,8 @@
-****# Welcome to the Lib_ft wiki
+# `Welcome to the LIB_FT wiki`
 
 This wiki is here to document all my personal functions. If you actually want documentation for the other functions, please, refer to the project instructions.
 
-****# TOC
+# TOC
 * ft_capitalize
 * ft_countwords
 * ft_islower
@@ -30,4 +30,3 @@ This wiki is here to document all my personal functions. If you actually want do
 * ft_count2darray
 * ft_strarrmax
 * ft_get_parent_path
-
